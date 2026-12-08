@@ -2,6 +2,25 @@
 
 (El más nuevo arriba: fecha, video, título y copy.)
 
+## 2026-12-08 · Giveaway 9 años (publicado 15:06, IG + FB Reel, colaboración @laseaa_laserclinic, portada «giveaway»)
+
+Cumplimos 9 años y queremos celebrarlo contigo: sorteamos una aplicación de botox en Quito 🎁
+
+Gracias por confiarnos tu piel todo este tiempo 🤍 Por eso le regalamos a una persona una aplicación de toxina botulínica en el tercio superior del rostro: frente, entrecejo y patas de gallo ✨
+
+¿Cómo participar? 👇
+
+1️⃣ Sigue a @laseaa_laserclinic y a @merzaesthetics_dplatam
+2️⃣ Dale like a este reel ❤️
+3️⃣ Etiqueta a 3 amigas en los comentarios (mientras más etiquetes, más oportunidades tienes 🍀)
+4️⃣ Comparte este reel en tu historia 📲
+
+📅 Anunciamos al ganador o ganadora el martes 15 de diciembre.
+
+📍 LASÉAA Láser Clinic, Quito
+
+#giveawayquito #sorteoquito #botoxquito #LASEAA
+
 ## 2026-12-03 · hiperplasia sebácea (publicado 19:09, IG + FB Reel, colaboración @laseaa_laserclinic, portada del usuario)
 
 ¿Granitos amarillentos en la cara que no son acné? 🤔
