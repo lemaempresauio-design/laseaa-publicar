@@ -2,6 +2,19 @@
 
 (El más nuevo arriba: fecha, video, título y copy.)
 
+## 2026-12-11 · poros grandes (publicado 11:53, IG + FB Reel, colaboración @laseaa_laserclinic, portada foto stock 7 con texto)
+
+¿Por qué tus poros se ven grandes? 🤔
+
+No es solo la genética 🧬 Se llenan de grasa, células muertas y restos de maquillaje, y eso los estira y los oscurece. Por eso se notan más en la nariz y en las mejillas 👃✨
+
+No se cierran, pero sí se ven más pequeños cuando están limpios 🤍 Una limpieza profunda y una rutina con exfoliación suave ayudan muchísimo 🧖‍♀️
+
+📍 LASÉAA Láser Clinic, Quito
+💬 Escríbenos por DM con la palabra «POROS» y te decimos qué tratamiento es ideal para tu piel 📲
+
+#porosdilatados #limpiezafacial #cuidadodelapiel #quito #laserquito
+
 ## 2026-12-08 · Giveaway 9 años (publicado 15:06, IG + FB Reel, colaboración @laseaa_laserclinic, portada «giveaway»)
 
 Cumplimos 9 años y queremos celebrarlo contigo: sorteamos una aplicación de botox en Quito 🎁
