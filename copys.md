@@ -2,6 +2,19 @@
 
 (El más nuevo arriba: fecha, video, título y copy.)
 
+## 2026-12-12 · antes/después estrías (IG + FB Reel)
+
+Estrías rojas que no se van con cremas 👀
+
+Así cambió la piel de nuestra paciente con el tratamiento para estrías en LASÉAA ✨ Mira el antes y el después: estrías menos marcadas y una piel más uniforme 🤍
+
+Cada piel es distinta, por eso primero la evaluamos y armamos el plan para ti 🩺
+
+📍 Agenda tu valoración en LASÉAA Láser Clinic, Quito
+💬 Escríbenos por DM con la palabra «ESTRÍAS» y te contamos todo 📲
+
+#estrias #laserquito #tratamientoestrias #quito #cuidadodelapiel
+
 ## 2026-12-11 · poros grandes (publicado 11:53, IG + FB Reel, colaboración @laseaa_laserclinic, portada foto stock 7 con texto)
 
 ¿Por qué tus poros se ven grandes? 🤔
