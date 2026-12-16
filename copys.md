@@ -72,3 +72,16 @@ Cada piel es distinta, por eso primero la evaluamos y armamos el plan para ti �
 💬 Escríbenos por DM con la palabra «MANCHAS» y te contamos todo 📲
 
 #manchasenlapiel #laserquito #tratamientofacial #quito #pielsana
+
+## 2026-12-16 · rosácea quiz (programado 08:00, IG + FB Reel, colaboración @laseaa_laserclinic, portada opción 6)
+
+¿Rosácea o acné? 🤔 Muchas veces se confunden… y no se tratan igual ⚠️
+
+Ponte a prueba con estas 3 preguntas y comenta tus respuestas 👇✨
+
+En LASÉAA evaluamos tu piel y te decimos qué tiene y qué tratamiento le conviene 🩺🤍
+
+📍 LASÉAA Láser Clinic, Quito
+💬 Escríbenos por DM con la palabra «ROSÁCEA» y te contamos todo 📲
+
+#rosacea #laserquito #cuidadodelapiel #quito #pielsensible
