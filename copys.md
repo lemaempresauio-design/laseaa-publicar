@@ -85,3 +85,16 @@ En LASÉAA evaluamos tu piel y te decimos qué tiene y qué tratamiento le convi
 💬 Escríbenos por DM con la palabra «ROSÁCEA» y te contamos todo 📲
 
 #rosacea #laserquito #cuidadodelapiel #quito #pielsensible
+
+## 2026-12-17 · Resurfacing facial CO2 (19:45)
+
+Piel con textura, marcas y cicatrices que ya no mejoran con cremas 👀
+
+Así se ve un resurfacing facial con láser CO2: renueva la piel desde las capas profundas y ayuda a mejorar textura, marcas y cicatrices ✨
+
+Cada piel responde distinto, por eso primero te valoramos.
+
+Escríbenos por DM con la palabra «CO2» y te contamos si es para ti 💬
+
+#resurfacing #laserco2 #laserquito #rejuvenecimientofacial #quito
+
