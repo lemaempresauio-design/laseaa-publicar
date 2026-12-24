@@ -112,3 +112,19 @@ En LASÉAA hacemos realidad tu carta: evaluamos tu piel y te decimos qué tratam
 💬 Escríbenos por DM con la palabra «SANTA» y te contamos todo 📲
 
 #laserquito #colageno #glowskin #quito #navidad
+
+
+## 2026-12-24 · feliz navidad
+
+¡Feliz Navidad de parte de todo el equipo LASÉAA! 🎄✨
+
+Que esta Navidad les regale momentos inolvidables, mucha unión, amor y felicidad 🤍
+
+Gracias por acompañarnos durante estos 9 años 🥹 Ustedes son parte de nuestra historia.
+
+¡Nos vemos en el 2027! 🥂
+
+🎁 Etiqueta a esa persona especial con la que compartes esta Navidad 👇
+📍 LASÉAA Láser Clinic, Quito
+
+#feliznavidad #navidad2026 #laserquito #quito #laseaa
