@@ -98,3 +98,17 @@ Escríbenos por DM con la palabra «CO2» y te contamos si es para ti 💬
 
 #resurfacing #laserco2 #laserquito #rejuvenecimientofacial #quito
 
+
+## 2026-12-24 · querido santa
+
+Querido Santa: este año me porté bien 🎅✨
+
+Quiero colágeno, una piel con mucho glow y, si no es mucho pedir, una mirada descansada 💉🤍
+
+En LASÉAA hacemos realidad tu carta: evaluamos tu piel y te decimos qué tratamiento le conviene 🩺
+
+🎁 Regálate (o regala) piel bonita esta Navidad
+📍 LASÉAA Láser Clinic, Quito
+💬 Escríbenos por DM con la palabra «SANTA» y te contamos todo 📲
+
+#laserquito #colageno #glowskin #quito #navidad
